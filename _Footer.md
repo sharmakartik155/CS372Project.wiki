@@ -1,6 +1,6 @@
-## OutlineR
+### OutlineR
 
-### Jon Sorensen
-### Kartik Sharma
-### Mehakdeep Singh
-### Philip Ottenbreit
+* Jon Sorensen
+* Kartik Sharma
+* Mehakdeep Singh
+* Philip Ottenbreit
