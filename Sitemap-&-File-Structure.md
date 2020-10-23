@@ -2,7 +2,7 @@
 This is the home page of the website. If the user is not logged in, demo.php is loaded underneath the header. If the user is already logged in, docs.php is loaded.
 
 # header.php
-This is the header that will be displayed on every page of the website. It will include the outlineR logo that links to the homepage and the product name both on the left side. On the right will be a pair of buttons that change dynamically depending on what page the user are on and if they are logged in.
+This is the header that will be displayed on every page of the website. It will include the outlineR logo that links to the homepage and the product name both on the left side. On the right will be a pair of buttons that change dynamically depending on what page the user is on and if they are logged in or not.
 
 # login.php
 A basic login page where the user provides an email/username and password to login in. There is also a link to the register page in case the user doesn't have an account.
