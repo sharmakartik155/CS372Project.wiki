@@ -43,8 +43,7 @@
 
 ### 2.1. Product perspective
 
-#### 2.1.1. There are no interfaces to other systems. The hypertext pages will be internally consistent and
-able to load all inline content. All public pages will be accessible by public internet end users. Product functions
+#### 2.1.1. 
 
 ### 2.2. Product functions
 
