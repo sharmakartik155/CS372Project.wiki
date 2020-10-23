@@ -13,3 +13,4 @@ Only one person has access to editting a doc at one time. Users can request edit
 Users can set permissions to their document in the same way one would set permissions in UNIX. This is an octal code that gives read, write and execute permissions for the user, group and other. 
 
 # Non-functional
+## Themes
