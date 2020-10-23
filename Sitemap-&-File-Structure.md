@@ -23,10 +23,10 @@ This is the page where users can access, edit and browse their docs. This page c
 This is where the user can browse through all of their docs including their recent doc, and the docs shared with them and a list of all of their docs.
 
 ## docs.php/edit
-This is where the user can edit their docs. The user can set their doc to be "Private", "Protected", "Unlisted" and "Public".
-Private - Only the user can access.
-Protected - Only those given access to the doc can access.
-Unlisted - Only those with a link can access.
+This is where the user can edit their docs. The user can set their doc to be "Private", "Protected", "Unlisted" and "Public".  
+Private - Only the user can access.  
+Protected - Only those given access to the doc can access.  
+Unlisted - Only those with a link can access.  
 Public - Anyone can access.
 
 ## docs.php/view
