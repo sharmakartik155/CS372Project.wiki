@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-### 1.1. Purpose
+###    1.1. Purpose
 
 #### 1.1.1. This document states the requirements of server-side hypertext file storage to enable a publicend user browsing system. These requirements serve as a basis for the acceptance procedure of this system. The document is also intended as a starting point for the design phase.
 
