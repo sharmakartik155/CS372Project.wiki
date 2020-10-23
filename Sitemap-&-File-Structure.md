@@ -20,10 +20,14 @@ The OutlineR demo will be featured on the home page when you are not logged in. 
 This is the page where users can access, edit and browse their docs. This page can only be accessed when the user is logged in and will replace demo.php. While logged in, the two buttons in the header will be "Logout" and "My Docs". "Logout" will load logout.php and log the user out of the site and load demo.php. 
 
 ## docs.php/broswe
-This is where the user can browse through all of their docs and the docs shared with them.
+This is where the user can browse through all of their docs including their recent doc, and the docs shared with them and a list of all of their docs.
 
 ## docs.php/edit
-This is where the user can edit their docs.
+This is where the user can edit their docs. The user can set their doc to be "Private", "Protected", "Unlisted" and "Public".
+Private - Only the user can access.
+Protected - Only those given access to the doc can access.
+Unlisted - Only those with a link can access.
+Public - Anyone can access.
 
 ## docs.php/view
 This is where the user can view their docs.
