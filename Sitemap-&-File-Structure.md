@@ -22,4 +22,4 @@ This page can only be accessed when the user is logged in. ...
 # footer.php
 This is a basic footer file that is loaded on every page that includes the name of the company and a 'contact us' link.
 
-See the storyboard3.png for visual representation of these files. These files are subject to change over the course of development.
+See /Storyboards/storyboard3.png for visual representation of these files. These files are subject to change over the course of development.
