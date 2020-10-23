@@ -35,6 +35,10 @@ This is where the user can view their docs.
 # settings.php
 This page can only be accessed when the user is logged in and while in docs.php. The button in the header will change from "Settings" to "My Docs" while on this page. There are four categories of settings here which are "Profile", "Preferences", "Security" and "Your Data". In "Profile" the user will be able to change their email, alias and avatar here as well as add a bio. In "Preferences" the user will be able to change their doc prefernces such as their themes, sizes and access. In "Security" the user can change... In "Your Data" the user will be able to delete or export their docs.
 
+# editor.php
+
+# viewer.php
+
 # footer.php
 This is a basic footer file that is loaded on every page that includes the name of the company and a 'contact us' link.
 
